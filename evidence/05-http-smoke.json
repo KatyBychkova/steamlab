@@ -1,0 +1,39 @@
+{
+  "endpoint": "http://nginx-nginx-ingress-controller.ingress.svc",
+  "stream": "smoke-1796490850081642632",
+  "empty": 404,
+  "invalid": 400,
+  "first_complete_window": {
+    "stream": "smoke-1796490850081642632",
+    "sequence": 51,
+    "latest": {
+      "timestamp": "2026-12-05T12:00:00Z",
+      "cpu": 90,
+      "rps": 500
+    },
+    "baseline_size": 50,
+    "ready": true,
+    "cpu": {
+      "mean": 40,
+      "sigma": 0,
+      "z_score": null,
+      "anomaly": true
+    },
+    "rps": {
+      "mean": 500,
+      "sigma": 0,
+      "z_score": null,
+      "anomaly": false
+    },
+    "next_cpu_forecast": 41,
+    "next_rps_forecast": 500,
+    "anomaly": true
+  },
+  "cache_states": [
+    "miss",
+    "hit",
+    "bypass",
+    "miss"
+  ],
+  "sequence_after_invalidation": 52
+}

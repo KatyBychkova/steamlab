@@ -99,5 +99,3 @@ Grafana: `kubectl -n monitoring port-forward svc/grafana 13000:80`. Открой
 | Мониторинг и нагрузка | Два дашборда Grafana, метрики Prometheus и правило Alertmanager. В минутном тесте версия 1.2.0 обработала 1 099,29 успешного запроса/с при 7 ответах HTTP 503. | [Дашборды](k8s/dashboards/), [оповещение](evidence/09-alertmanager.json), [CSV повторного теста](evidence/audit-v120-1200_stats.csv), [скриншоты](evidence/screenshots/) |
 
 В пяти файлах приложения 631 строка Go с учётом пустых строк и 578 непустых строк. Тестовые файлы посчитаны отдельно.
-#   s t e a m l a b  
- 

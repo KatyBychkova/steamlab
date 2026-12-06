@@ -1,0 +1,17 @@
+{
+  "target": "http://streamlab.streamlab.svc:8080",
+  "stream": "stable",
+  "pairs": 1800,
+  "on": {
+    "mean_ms": 0.5986018711111111,
+    "p50_ms": 0.5198645,
+    "p95_ms": 0.991725
+  },
+  "off": {
+    "mean_ms": 0.6243132388888889,
+    "p50_ms": 0.544768,
+    "p95_ms": 1.043632
+  },
+  "mean_reduction_percent": 4.118344154216114,
+  "p50_reduction_percent": 4.571395529840238
+}

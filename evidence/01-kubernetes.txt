@@ -1,0 +1,16 @@
+NAME                            READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES                                             SELECTOR
+deployment.apps/locust-runner   1/1     1            1           14m   locust       locustio/locust:2.37.10                            app=locust-runner
+deployment.apps/redis-master    1/1     1            1           16m   redis        docker.io/bitnamilegacy/redis:7.4.3-debian-12-r0   app.kubernetes.io/component=master,app.kubernetes.io/instance=redis,app.kubernetes.io/name=redis
+deployment.apps/streamlab       2/2     2            2           14m   app          streamlab:1.1.0                                    app=streamlab
+
+NAME                                 READY   STATUS    RESTARTS   AGE   IP            NODE                      NOMINATED NODE   READINESS GATES
+pod/locust-runner-6479548fc8-8dbb5   1/1     Running   0          14m   10.244.0.15   streamlab-control-plane   <none>           <none>
+pod/redis-master-7f8d87b8c6-gkm7t    1/1     Running   0          16m   10.244.0.9    streamlab-control-plane   <none>           <none>
+pod/streamlab-d79c54c7c-mm4l8        1/1     Running   0          4s    10.244.0.27   streamlab-control-plane   <none>           <none>
+pod/streamlab-d79c54c7c-qx949        1/1     Running   0          6s    10.244.0.26   streamlab-control-plane   <none>           <none>
+
+NAME                                            REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/streamlab   Deployment/streamlab   cpu: 4%/70%   2         5         2          14m
+
+NAME                                  CLASS   HOSTS            ADDRESS   PORTS   AGE
+ingress.networking.k8s.io/streamlab   nginx   streamlab.test             80      14m

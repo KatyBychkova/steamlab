@@ -1,0 +1,23 @@
+{
+  "target": "http://nginx-nginx-ingress-controller.ingress.svc",
+  "stream": "stable",
+  "pairs": 1800,
+  "mode": "local",
+  "response_cache_states_including_warmup": {
+    "bypass": 1830,
+    "hit": 6,
+    "local": 1824
+  },
+  "on": {
+    "mean_ms": 1.0036753033333334,
+    "p50_ms": 0.889448,
+    "p95_ms": 1.580674
+  },
+  "off": {
+    "mean_ms": 1.3795294883333333,
+    "p50_ms": 1.196082,
+    "p95_ms": 2.137736
+  },
+  "mean_reduction_percent": 27.245099737163635,
+  "p50_reduction_percent": 25.636536625415317
+}

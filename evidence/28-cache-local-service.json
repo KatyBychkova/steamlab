@@ -1,0 +1,23 @@
+{
+  "target": "http://streamlab.streamlab.svc:8080",
+  "stream": "stable",
+  "pairs": 1800,
+  "mode": "local",
+  "response_cache_states_including_warmup": {
+    "bypass": 1830,
+    "hit": 2,
+    "local": 1828
+  },
+  "on": {
+    "mean_ms": 0.6429546277777778,
+    "p50_ms": 0.575016,
+    "p95_ms": 1.028718
+  },
+  "off": {
+    "mean_ms": 1.21255894,
+    "p50_ms": 0.974161,
+    "p95_ms": 1.712496
+  },
+  "mean_reduction_percent": 46.97539174650118,
+  "p50_reduction_percent": 40.97320668760093
+}

@@ -1,0 +1,28 @@
+persistence:
+  enabled: false
+env:
+  GF_AUTH_ANONYMOUS_ENABLED: "true"
+  GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+datasources:
+  datasources.yaml:
+    apiVersion: 1
+    datasources:
+      - name: Prometheus
+        uid: streamlab-prom
+        type: prometheus
+        access: proxy
+        url: http://prometheus-server.monitoring.svc
+        isDefault: true
+dashboardProviders:
+  dashboardproviders.yaml:
+    apiVersion: 1
+    providers:
+      - name: streamlab
+        orgId: 1
+        folder: StreamLab
+        type: file
+        disableDeletion: true
+        options:
+          path: /var/lib/grafana/dashboards/streamlab
+dashboardsConfigMaps:
+  streamlab: streamlab-dashboards

@@ -1,0 +1,10 @@
+NAME                                 READY   STATUS    RESTARTS   AGE   IP            NODE                      NOMINATED NODE   READINESS GATES
+pod/locust-runner-6479548fc8-8dbb5   1/1     Running   0          57m   10.244.0.15   streamlab-control-plane   <none>           <none>
+pod/redis-master-7f8d87b8c6-gkm7t    1/1     Running   0          59m   10.244.0.9    streamlab-control-plane   <none>           <none>
+pod/streamlab-74f4ccd4d-2kgbl        1/1     Running   0          19s   10.244.0.37   streamlab-control-plane   <none>           <none>
+pod/streamlab-74f4ccd4d-k8dl2        1/1     Running   0          19s   10.244.0.38   streamlab-control-plane   <none>           <none>
+pod/streamlab-74f4ccd4d-slh5j        1/1     Running   0          25m   10.244.0.33   streamlab-control-plane   <none>           <none>
+pod/streamlab-74f4ccd4d-vdls7        1/1     Running   0          24m   10.244.0.34   streamlab-control-plane   <none>           <none>
+
+NAME                                            REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/streamlab   Deployment/streamlab   cpu: 113%/70%   2         5         4          57m

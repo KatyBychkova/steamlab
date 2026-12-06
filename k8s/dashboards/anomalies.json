@@ -1,0 +1,144 @@
+{
+  "title": "Аномалии и Redis",
+  "uid": "streamlab-anomalies",
+  "schemaVersion": 39,
+  "tags": [
+    "streamlab"
+  ],
+  "timezone": "browser",
+  "refresh": "10s",
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "Аномальные наблюдения в минуту",
+      "type": "timeseries",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "streamlab-prom"
+      },
+      "gridPos": {
+        "h": 9,
+        "w": 12,
+        "x": 0,
+        "y": 0
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(rate(streamlab_anomalies_total[1m])) * 60",
+          "legendFormat": "Аномалии/мин",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "streamlab-prom"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Доля аномальных наблюдений",
+      "type": "timeseries",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "streamlab-prom"
+      },
+      "gridPos": {
+        "h": 9,
+        "w": 12,
+        "x": 12,
+        "y": 0
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent"
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "100 * sum(rate(streamlab_anomalies_total[1m])) / clamp_min(sum(rate(streamlab_observations_total[1m])), 0.000001)",
+          "legendFormat": "Аномалии",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "streamlab-prom"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Чтения Redis по результату",
+      "type": "timeseries",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "streamlab-prom"
+      },
+      "gridPos": {
+        "h": 9,
+        "w": 12,
+        "x": 0,
+        "y": 9
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "reqps"
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum by (result) (rate(streamlab_cache_reads_total[1m]))",
+          "legendFormat": "{{result}}",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "streamlab-prom"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Отклонения при переполнении очереди",
+      "type": "timeseries",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "streamlab-prom"
+      },
+      "gridPos": {
+        "h": 9,
+        "w": 12,
+        "x": 12,
+        "y": 9
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "reqps"
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(rate(streamlab_queue_rejected_total[1m]))",
+          "legendFormat": "Очередь",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "streamlab-prom"
+          }
+        }
+      ]
+    }
+  ]
+}

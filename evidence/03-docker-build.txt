@@ -1,0 +1,51 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 353B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/golang:1.26.3-alpine
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 112B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [build 1/6] FROM docker.io/library/golang:1.26.3-alpine@sha256:91eda9776261207ea25fd06b5b7fed8d397dd2c0a283e77f2ab6e91bfa71079d
+#5 resolve docker.io/library/golang:1.26.3-alpine@sha256:91eda9776261207ea25fd06b5b7fed8d397dd2c0a283e77f2ab6e91bfa71079d 0.1s done
+#5 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 167B done
+#4 DONE 0.0s
+
+#6 [build 4/6] RUN go mod download
+#6 CACHED
+
+#7 [build 5/6] COPY main.go redis.go service.go stats.go ./
+#7 CACHED
+
+#8 [build 2/6] WORKDIR /src
+#8 CACHED
+
+#9 [build 3/6] COPY go.mod go.sum ./
+#9 CACHED
+
+#10 [build 6/6] RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /streamlab .
+#10 CACHED
+
+#11 [stage-1 1/1] COPY --from=build /streamlab /streamlab
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:70c87f01a7e4809903ba28fd65ca6fb0bbf58315d5eef06093caf346e816e679 0.0s done
+#12 exporting config sha256:81074bb38360b4e9645e0288bd49990aed761ca8c7c208ab947fde4a19eef0cc done
+#12 naming to docker.io/library/streamlab:1.0.0 0.0s done
+#12 unpacking to docker.io/library/streamlab:1.0.0 0.0s done
+#12 DONE 0.1s
+id=sha256:70c87f01a7e4809903ba28fd65ca6fb0bbf58315d5eef06093caf346e816e679 os=linux architecture=amd64 size_bytes=5394465
+Image: "streamlab:1.0.0" with ID "sha256:70c87f01a7e4809903ba28fd65ca6fb0bbf58315d5eef06093caf346e816e679" not yet present on node "streamlab-control-plane", loading...

@@ -1,0 +1,9 @@
+
+health pod                        endpoint                        lastError
+------ ---                        --------                        ---------
+up     streamlab-6ff569d6f8-vmmnl http://10.244.0.24:8080/metrics 
+up     streamlab-6ff569d6f8-8zfbf http://10.244.0.23:8080/metrics 
+up     streamlab-6ff569d6f8-4cphn http://10.244.0.21:8080/metrics 
+up     streamlab-6ff569d6f8-mwtkq http://10.244.0.22:8080/metrics 
+
+

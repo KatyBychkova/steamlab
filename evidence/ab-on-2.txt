@@ -1,0 +1,20 @@
+2026-12-05T20:21:12.1536253+03:00 mode=cache target_rps=500 users=100 duration=25s target=http://nginx-nginx-ingress-controller.ingress.svc stream=stable
+[2026-12-05 17:21:13,234] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Starting Locust 2.37.10
+[2026-12-05 17:21:13,236] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Run time limit set to 25 seconds
+[2026-12-05 17:21:13,239] locust-runner-6479548fc8-8dbb5/INFO/locust.runners: Ramping to 100 users at a rate of 100.00 per second
+[2026-12-05 17:21:13,243] locust-runner-6479548fc8-8dbb5/INFO/locust.runners: All users spawned: {"StreamUser": 100} (100 total users)
+[2026-12-05 17:21:37,792] locust-runner-6479548fc8-8dbb5/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-05 17:21:37,837] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /analyze                                                                   12300     0(0.00%) |     22       0     220     20 |  502.34        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     12300     0(0.00%) |     22       0     220     20 |  502.34        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      GET /analyze                                                                           20     27     30     32     41     50     69     92    200    210    220  12300
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             20     27     30     32     41     50     69     92    200    210    220  12300
+

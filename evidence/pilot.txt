@@ -1,0 +1,20 @@
+2026-12-05T20:03:09.2789728+03:00 mode=ingest target_rps=500 users=50 duration=55s target=http://nginx-nginx-ingress-controller.ingress.svc stream=pilot
+[2026-12-05 17:03:10,586] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Starting Locust 2.37.10
+[2026-12-05 17:03:10,590] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Run time limit set to 55 seconds
+[2026-12-05 17:03:10,594] locust-runner-6479548fc8-8dbb5/INFO/locust.runners: Ramping to 50 users at a rate of 50.00 per second
+[2026-12-05 17:03:10,600] locust-runner-6479548fc8-8dbb5/INFO/locust.runners: All users spawned: {"StreamUser": 50} (50 total users)
+[2026-12-05 17:04:04,882] locust-runner-6479548fc8-8dbb5/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-05 17:04:05,067] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     POST /ingest                                                                   27081     0(0.00%) |      4       1     172      3 |  498.93        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     27081     0(0.00%) |      4       1     172      3 |  498.93        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     POST /ingest                                                                            3      4      4      5      7     11     23     34    130    170    170  27081
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              3      4      4      5      7     11     23     34    130    170    170  27081
+

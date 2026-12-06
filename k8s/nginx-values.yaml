@@ -1,0 +1,7 @@
+controller:
+  ingressClass:
+    name: nginx
+    create: true
+  enableCustomResources: false
+  service:
+    type: ClusterIP

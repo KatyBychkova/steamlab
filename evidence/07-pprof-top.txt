@@ -1,0 +1,23 @@
+File: streamlab
+Build ID: 9a7dfc621e8cbc045a8f4acfc39e403c25779655
+Type: cpu
+Time: 2026-12-05 20:05:25 MSK
+Duration: 25s, Total samples = 2.59s (10.36%)
+Showing nodes accounting for 1.63s, 62.93% of 2.59s total
+Dropped 160 nodes (cum <= 0.01s)
+Showing top 14 nodes out of 250
+      flat  flat%   sum%        cum   cum%
+     0.79s 30.50% 30.50%      0.79s 30.50%  internal/runtime/syscall/linux.Syscall6
+     0.47s 18.15% 48.65%      0.47s 18.15%  runtime.futex
+     0.06s  2.32% 50.97%      0.06s  2.32%  runtime.memclrNoHeapPointers
+     0.04s  1.54% 52.51%      0.04s  1.54%  internal/strconv.readFloat
+     0.04s  1.54% 54.05%      0.38s 14.67%  main.(*service).handle
+     0.04s  1.54% 55.60%      0.04s  1.54%  runtime.(*mspan).writeHeapBitsSmall
+     0.03s  1.16% 56.76%      0.07s  2.70%  runtime.(*stkframe).getStackMap
+     0.03s  1.16% 57.92%      0.03s  1.16%  runtime.step
+     0.03s  1.16% 59.07%      0.03s  1.16%  runtime.unlock2
+     0.02s  0.77% 59.85%      0.04s  1.54%  encoding/json.checkValid
+     0.02s  0.77% 60.62%      0.06s  2.32%  encoding/json.structEncoder.encode
+     0.02s  0.77% 61.39%      0.02s  0.77%  indexbytebody
+     0.02s  0.77% 62.16%      0.03s  1.16%  runtime.(*unwinder).initAt
+     0.02s  0.77% 62.93%      0.02s  0.77%  runtime.acquirem (inline)

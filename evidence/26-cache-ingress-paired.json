@@ -1,0 +1,17 @@
+{
+  "target": "http://nginx-nginx-ingress-controller.ingress.svc",
+  "stream": "stable",
+  "pairs": 1800,
+  "on": {
+    "mean_ms": 1.0816392311111112,
+    "p50_ms": 1.0080775,
+    "p95_ms": 1.573699
+  },
+  "off": {
+    "mean_ms": 1.1088577344444444,
+    "p50_ms": 1.0249294999999998,
+    "p95_ms": 1.607603
+  },
+  "mean_reduction_percent": 2.4546434125717775,
+  "p50_reduction_percent": 1.6442106505861975
+}

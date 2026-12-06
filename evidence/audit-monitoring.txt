@@ -1,0 +1,25 @@
+NAME                                                 READY   STATUS    RESTARTS   AGE
+pod/grafana-75dcff8bb-45v8l                          1/1     Running   0          61m
+pod/prometheus-alertmanager-0                        1/1     Running   0          61m
+pod/prometheus-kube-state-metrics-5b9cfb448c-82fn4   1/1     Running   0          61m
+pod/prometheus-server-7dd457dc49-7jt7k               2/2     Running   0          61m
+
+NAME                                       TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)    AGE
+service/grafana                            ClusterIP   10.96.84.161   <none>        80/TCP     61m
+service/prometheus-alertmanager            ClusterIP   10.96.248.52   <none>        9093/TCP   61m
+service/prometheus-alertmanager-headless   ClusterIP   None           <none>        9093/TCP   61m
+service/prometheus-kube-state-metrics      ClusterIP   10.96.78.159   <none>        8080/TCP   61m
+service/prometheus-server                  ClusterIP   10.96.172.89   <none>        80/TCP     61m
+
+NAME                                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/grafana                         1/1     1            1           61m
+deployment.apps/prometheus-kube-state-metrics   1/1     1            1           61m
+deployment.apps/prometheus-server               1/1     1            1           61m
+
+NAME                                                       DESIRED   CURRENT   READY   AGE
+replicaset.apps/grafana-75dcff8bb                          1         1         1       61m
+replicaset.apps/prometheus-kube-state-metrics-5b9cfb448c   1         1         1       61m
+replicaset.apps/prometheus-server-7dd457dc49               1         1         1       61m
+
+NAME                                       READY   AGE
+statefulset.apps/prometheus-alertmanager   1/1     61m

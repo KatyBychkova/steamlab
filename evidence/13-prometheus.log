@@ -1,0 +1,20 @@
+time=2026-12-05T16:59:11.910Z level=INFO source=head.go:752 msg="Replaying WAL, this may take a while" component=tsdb
+time=2026-12-05T16:59:11.913Z level=INFO source=head.go:825 msg="WAL segment loaded" component=tsdb segment=0 maxSegment=0 duration=2.934183ms
+time=2026-12-05T16:59:11.913Z level=INFO source=head.go:862 msg="WAL replay completed" component=tsdb checkpoint_replay_duration=109.021µs wal_replay_duration=3.075911ms wbl_replay_duration=300ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=123.424µs total_replay_duration=3.693433ms
+time=2026-12-05T16:59:11.922Z level=INFO source=main.go:1287 msg="filesystem information" fs_type=EXT4_SUPER_MAGIC
+time=2026-12-05T16:59:11.922Z level=INFO source=main.go:1290 msg="TSDB started"
+time=2026-12-05T16:59:11.922Z level=INFO source=main.go:1475 msg="Loading configuration file" filename=/etc/config/prometheus.yml
+time=2026-12-05T16:59:11.930Z level=INFO source=kubernetes.go:321 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=kubernetes-service-endpoints
+time=2026-12-05T16:59:11.933Z level=INFO source=kubernetes.go:321 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=prometheus-pushgateway
+time=2026-12-05T16:59:11.933Z level=INFO source=kubernetes.go:321 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=streamlab
+time=2026-12-05T16:59:11.934Z level=INFO source=kubernetes.go:321 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=kubernetes-nodes
+time=2026-12-05T16:59:11.935Z level=INFO source=kubernetes.go:321 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=kubernetes-pods
+time=2026-12-05T16:59:11.945Z level=INFO source=kubernetes.go:321 msg="Using pod service account via in-cluster config" component="discovery manager notify" discovery=kubernetes config=config-0
+time=2026-12-05T16:59:12.013Z level=INFO source=main.go:1514 msg="updated GOGC" old=100 new=75
+time=2026-12-05T16:59:12.014Z level=INFO source=main.go:1524 msg="Completed loading of configuration file" db_storage=43.709µs remote_storage=27.205µs web_handler=600ns query_engine=1.801µs scrape=4.374269ms scrape_sd=12.228728ms notify=2.635824ms notify_sd=3.834162ms rules=64.865383ms tracing=13.903µs filename=/etc/config/prometheus.yml totalDuration=91.615697ms
+time=2026-12-05T16:59:12.014Z level=INFO source=main.go:1251 msg="Server is ready to receive web requests."
+time=2026-12-05T16:59:12.014Z level=INFO source=manager.go:175 msg="Starting rule manager..." component="rule manager"
+time=2026-12-05T16:59:12.186Z level=INFO source=warnings.go:70 msg="v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice" component=k8s_client_runtime
+time=2026-12-05T16:59:12.314Z level=INFO source=warnings.go:70 msg="v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice" component=k8s_client_runtime
+time=2026-12-05T17:00:49.974Z level=INFO source=main.go:1475 msg="Loading configuration file" filename=/etc/config/prometheus.yml
+time=2026-12-05T17:00:50.156Z level=INFO source=main.go:1524 msg="Completed loading of configuration file" db_storage=88.324µs remote_storage=3.901µs web_handler=50.813µs query_engine=3.2µs scrape=41.781855ms scrape_sd=266.572µs notify=5.436177ms notify_sd=103.428µs rules=91.922982ms tracing=144.839µs filename=/etc/config/prometheus.yml totalDuration=182.80048ms

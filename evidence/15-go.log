@@ -1,0 +1,18 @@
+[pod/streamlab-6ff569d6f8-4cphn/app] {"time":"2026-12-05T17:04:47.589077712Z","level":"INFO","msg":"serving HTTP","address":":8080","redis":"redis-master:6379","window":50,"anomaly_threshold":2,"workers":16}
+[pod/streamlab-6ff569d6f8-4cphn/app] {"time":"2026-12-05T17:06:51.741487866Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"read tcp 10.244.0.21:38246->10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-4cphn/app] {"time":"2026-12-05T17:06:51.749656973Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"read tcp 10.244.0.21:38144->10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-4cphn/app] {"time":"2026-12-05T17:06:51.75051311Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"read tcp 10.244.0.21:38254->10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-4cphn/app] {"time":"2026-12-05T17:06:51.76563883Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"read tcp 10.244.0.21:38256->10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-8zfbf/app] {"time":"2026-12-05T17:05:10.677325478Z","level":"INFO","msg":"serving HTTP","address":":8080","redis":"redis-master:6379","window":50,"anomaly_threshold":2,"workers":16}
+[pod/streamlab-6ff569d6f8-mwtkq/app] {"time":"2026-12-05T17:04:48.646510968Z","level":"INFO","msg":"serving HTTP","address":":8080","redis":"redis-master:6379","window":50,"anomaly_threshold":2,"workers":16}
+[pod/streamlab-6ff569d6f8-t98k7/app] {"time":"2026-12-05T17:06:26.532436031Z","level":"INFO","msg":"serving HTTP","address":":8080","redis":"redis-master:6379","window":50,"anomaly_threshold":2,"workers":16}
+[pod/streamlab-6ff569d6f8-t98k7/app] {"time":"2026-12-05T17:06:51.709719283Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"read tcp 10.244.0.25:34302->10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-t98k7/app] {"time":"2026-12-05T17:06:51.70995532Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"read tcp 10.244.0.25:34452->10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-t98k7/app] {"time":"2026-12-05T17:06:51.711050096Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"read tcp 10.244.0.25:34474->10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-t98k7/app] {"time":"2026-12-05T17:06:51.711626188Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"read tcp 10.244.0.25:34342->10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-t98k7/app] {"time":"2026-12-05T17:06:51.712534633Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"read tcp 10.244.0.25:34318->10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-t98k7/app] {"time":"2026-12-05T17:06:51.726462562Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-t98k7/app] {"time":"2026-12-05T17:06:51.760880969Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-t98k7/app] {"time":"2026-12-05T17:06:52.93899791Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-6ff569d6f8-vmmnl/app] {"time":"2026-12-05T17:05:10.844920777Z","level":"INFO","msg":"serving HTTP","address":":8080","redis":"redis-master:6379","window":50,"anomaly_threshold":2,"workers":16}
+[pod/streamlab-6ff569d6f8-vmmnl/app] {"time":"2026-12-05T17:06:51.785219563Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"read tcp 10.244.0.24:56380->10.96.66.231:6379: i/o timeout"}

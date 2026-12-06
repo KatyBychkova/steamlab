@@ -1,0 +1,5 @@
+NAME                        READY   STATUS    RESTARTS   AGE    IP            NODE                      NOMINATED NODE   READINESS GATES
+streamlab-d79c54c7c-948qg   1/1     Running   0          70s    10.244.0.29   streamlab-control-plane   <none>           <none>
+streamlab-d79c54c7c-mm4l8   1/1     Running   0          107s   10.244.0.27   streamlab-control-plane   <none>           <none>
+streamlab-d79c54c7c-qx949   1/1     Running   0          109s   10.244.0.26   streamlab-control-plane   <none>           <none>
+streamlab-d79c54c7c-v429s   1/1     Running   0          70s    10.244.0.28   streamlab-control-plane   <none>           <none>

@@ -1,0 +1,21 @@
+{
+  "streamlab_targets": [
+    {
+      "scrapeUrl": "http://10.244.0.33:8080/metrics",
+      "health": "up",
+      "lastError": ""
+    },
+    {
+      "scrapeUrl": "http://10.244.0.34:8080/metrics",
+      "health": "up",
+      "lastError": ""
+    }
+  ],
+  "alerts": [
+    "StreamAnomaliesHigh"
+  ],
+  "grafana_dashboards": [
+    "API и масштабирование",
+    "Аномалии и Redis"
+  ]
+}

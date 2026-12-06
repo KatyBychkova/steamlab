@@ -1,0 +1,10 @@
+=== RUN   TestLocalCacheExpiresAndPreservesRecentRead
+--- PASS: TestLocalCacheExpiresAndPreservesRecentRead (0.00s)
+=== RUN   TestForecastAndClassification
+--- PASS: TestForecastAndClassification (0.00s)
+=== RUN   TestSyntheticQuality
+    stats_test.go:72: events=1500 warmup=50 TP=44 TN=1406 FP=0 FN=0
+    stats_test.go:73: accuracy_cpu=96.56% accuracy_rps=97.84% false_positive_rate=0.00% recall=100.00%
+--- PASS: TestSyntheticQuality (0.00s)
+PASS
+ok  	streamlab	0.089s

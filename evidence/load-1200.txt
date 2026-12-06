@@ -1,0 +1,21 @@
+2026-12-05T20:19:14.0882388+03:00 mode=ingest target_rps=1200 users=150 duration=60s target=http://nginx-nginx-ingress-controller.ingress.svc stream=capacity
+[2026-12-05 17:19:15,549] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Starting Locust 2.37.10
+[2026-12-05 17:19:15,551] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-05 17:19:15,554] locust-runner-6479548fc8-8dbb5/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-12-05 17:19:15,555] locust-runner-6479548fc8-8dbb5/INFO/locust.runners: Ramping to 150 users at a rate of 150.00 per second
+[2026-12-05 17:19:15,566] locust-runner-6479548fc8-8dbb5/INFO/locust.runners: All users spawned: {"StreamUser": 150} (150 total users)
+[2026-12-05 17:20:14,948] locust-runner-6479548fc8-8dbb5/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-05 17:20:15,224] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     POST /ingest                                                                   68414     0(0.00%) |     37       1    1118     27 | 1146.72        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     68414     0(0.00%) |     37       1    1118     27 | 1146.72        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     POST /ingest                                                                           27     38     46     53     77    100    130    160    400    980   1100  68414
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             27     38     46     53     77    100    130    160    400    980   1100  68414
+

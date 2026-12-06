@@ -1,0 +1,90 @@
+2026-12-05T20:02:44.6516700+03:00
+NAME        REFERENCE              TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: <unknown>/70%   2         5         2          3m21s
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-7f556b964d-99wsc   19m          2Mi             
+streamlab-7f556b964d-cznn9   15m          3Mi             
+2026-12-05T20:02:52.9136956+03:00
+NAME        REFERENCE              TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: <unknown>/70%   2         5         2          3m30s
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-7f556b964d-99wsc   19m          2Mi             
+streamlab-7f556b964d-cznn9   15m          3Mi             
+2026-12-05T20:03:01.1274449+03:00
+NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: 4%/70%   2         5         2          3m38s
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-7f556b964d-99wsc   2m           5Mi             
+streamlab-7f556b964d-cznn9   1m           3Mi             
+2026-12-05T20:03:09.3397669+03:00
+NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: 4%/70%   2         5         2          3m46s
+2026-12-05T20:03:17.6089679+03:00
+NAME        REFERENCE              TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: <unknown>/70%   2         5         2          3m54s
+2026-12-05T20:03:25.8712836+03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: 988%/70%   2         5         2          4m3s
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-68d6d9fcfb-vkfz6   217m         8Mi             
+streamlab-68d6d9fcfb-vnhtp   218m         8Mi             
+2026-12-05T20:03:34.2505052+03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: 988%/70%   2         5         2          4m11s
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-68d6d9fcfb-vkfz6   217m         8Mi             
+streamlab-68d6d9fcfb-vnhtp   218m         8Mi             
+2026-12-05T20:03:42.4863072+03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: 745%/70%   2         5         5          4m19s
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-68d6d9fcfb-7wd5r   91m          7Mi             
+streamlab-68d6d9fcfb-fwvsr   100m         7Mi             
+streamlab-68d6d9fcfb-n9z5n   114m         8Mi             
+streamlab-68d6d9fcfb-vkfz6   150m         9Mi             
+streamlab-68d6d9fcfb-vnhtp   178m         8Mi             
+2026-12-05T20:03:50.7582885+03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: 745%/70%   2         5         5          4m27s
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-68d6d9fcfb-7wd5r   91m          7Mi             
+streamlab-68d6d9fcfb-fwvsr   100m         7Mi             
+streamlab-68d6d9fcfb-n9z5n   114m         8Mi             
+streamlab-68d6d9fcfb-vkfz6   150m         9Mi             
+streamlab-68d6d9fcfb-vnhtp   178m         8Mi             
+2026-12-05T20:03:59.0857483+03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: 450%/70%   2         5         5          4m36s
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-68d6d9fcfb-7wd5r   97m          8Mi             
+streamlab-68d6d9fcfb-fwvsr   98m          8Mi             
+streamlab-68d6d9fcfb-n9z5n   101m         8Mi             
+streamlab-68d6d9fcfb-vkfz6   100m         8Mi             
+streamlab-68d6d9fcfb-vnhtp   100m         8Mi             
+2026-12-05T20:04:07.3919046+03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: 450%/70%   2         5         5          4m44s
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-68d6d9fcfb-7wd5r   97m          8Mi             
+streamlab-68d6d9fcfb-fwvsr   98m          8Mi             
+streamlab-68d6d9fcfb-n9z5n   101m         8Mi             
+streamlab-68d6d9fcfb-vkfz6   100m         8Mi             
+streamlab-68d6d9fcfb-vnhtp   100m         8Mi             
+2026-12-05T20:04:15.6270920+03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: 464%/70%   2         5         5          4m52s
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-68d6d9fcfb-7wd5r   106m         8Mi             
+streamlab-68d6d9fcfb-fwvsr   101m         8Mi             
+streamlab-68d6d9fcfb-n9z5n   104m         8Mi             
+streamlab-68d6d9fcfb-vkfz6   103m         9Mi             
+streamlab-68d6d9fcfb-vnhtp   97m          8Mi             
+2026-12-05T20:04:23.8343126+03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+streamlab   Deployment/streamlab   cpu: 464%/70%   2         5         5          5m
+NAME                         CPU(cores)   MEMORY(bytes)   
+streamlab-68d6d9fcfb-7wd5r   106m         8Mi             
+streamlab-68d6d9fcfb-fwvsr   101m         8Mi             
+streamlab-68d6d9fcfb-n9z5n   104m         8Mi             
+streamlab-68d6d9fcfb-vkfz6   103m         9Mi             
+streamlab-68d6d9fcfb-vnhtp   97m          8Mi             

@@ -1,0 +1,24 @@
+[pod/streamlab-d79c54c7c-9xqcj/app] {"time":"2026-12-05T17:20:06.388709521Z","level":"INFO","msg":"serving HTTP","address":":8080","redis":"redis-master:6379","window":50,"anomaly_threshold":2,"workers":16}
+[pod/streamlab-d79c54c7c-mm4l8/app] {"time":"2026-12-05T17:14:07.262330864Z","level":"INFO","msg":"serving HTTP","address":":8080","redis":"redis-master:6379","window":50,"anomaly_threshold":2,"workers":16}
+[pod/streamlab-d79c54c7c-qx949/app] {"time":"2026-12-05T17:14:05.501505963Z","level":"INFO","msg":"serving HTTP","address":":8080","redis":"redis-master:6379","window":50,"anomaly_threshold":2,"workers":16}
+[pod/streamlab-d79c54c7c-qx949/app] {"time":"2026-12-05T17:15:21.563850922Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-v429s/app] {"time":"2026-12-05T17:15:21.485881668Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-v429s/app] {"time":"2026-12-05T17:15:21.482921313Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-v429s/app] {"time":"2026-12-05T17:15:21.486370776Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-v429s/app] {"time":"2026-12-05T17:15:21.482721068Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-v429s/app] {"time":"2026-12-05T17:15:21.482834193Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-v429s/app] {"time":"2026-12-05T17:15:21.483301497Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-v429s/app] {"time":"2026-12-05T17:15:21.474855228Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-v429s/app] {"time":"2026-12-05T17:15:22.934213474Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-v429s/app] {"time":"2026-12-05T17:15:22.934886423Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-v429s/app] {"time":"2026-12-05T17:15:22.93500855Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-948qg/app] {"time":"2026-12-05T17:15:21.479558469Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-948qg/app] {"time":"2026-12-05T17:15:21.56347974Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-948qg/app] {"time":"2026-12-05T17:15:21.563536052Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-948qg/app] {"time":"2026-12-05T17:15:21.563488842Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-948qg/app] {"time":"2026-12-05T17:15:21.563511247Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-948qg/app] {"time":"2026-12-05T17:15:21.652120455Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-948qg/app] {"time":"2026-12-05T17:15:22.935618185Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-948qg/app] {"time":"2026-12-05T17:15:22.93577932Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-948qg/app] {"time":"2026-12-05T17:15:22.93582093Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}
+[pod/streamlab-d79c54c7c-948qg/app] {"time":"2026-12-05T17:15:22.935872441Z","level":"WARN","msg":"analysis request failed","method":"POST","error":"dial tcp 10.96.66.231:6379: i/o timeout"}

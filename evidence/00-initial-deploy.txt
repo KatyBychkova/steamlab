@@ -1,0 +1,9 @@
+27s         Normal    Pulled                         pod/locust-runner-6479548fc8-8dbb5    Successfully pulled image "locustio/locust:2.37.10" in 27.376s (2m15.582s including waiting). Image size: 91948763 bytes.
+27s         Normal    Created                        pod/locust-runner-6479548fc8-8dbb5    Created container: locust
+26s         Normal    Started                        pod/locust-runner-6479548fc8-8dbb5    Started container locust
+22s         Warning   Failed                         pod/streamlab-7f556b964d-cznn9        Error: ErrImageNeverPull
+14s         Warning   Failed                         pod/streamlab-7f556b964d-99wsc        Error: ErrImageNeverPull
+14s         Warning   ErrImageNeverPull              pod/streamlab-7f556b964d-99wsc        Container image "streamlab:1.0.0" is not present with pull policy of Never
+9s          Warning   ErrImageNeverPull              pod/streamlab-7f556b964d-cznn9        Container image "streamlab:1.0.0" is not present with pull policy of Never
+1s          Warning   FailedGetResourceMetric        horizontalpodautoscaler/streamlab     failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+1s          Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/streamlab     invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API

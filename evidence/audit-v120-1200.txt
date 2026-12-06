@@ -1,0 +1,27 @@
+2026-12-05T20:56:45.8378617+03:00 mode=ingest target_rps=1200 users=150 duration=60s target=http://nginx-nginx-ingress-controller.ingress.svc stream=audit-capacity
+[2026-12-05 17:56:47,808] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Starting Locust 2.37.10
+[2026-12-05 17:56:47,864] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-05 17:56:47,880] locust-runner-6479548fc8-8dbb5/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-12-05 17:56:47,881] locust-runner-6479548fc8-8dbb5/INFO/locust.runners: Ramping to 150 users at a rate of 150.00 per second
+[2026-12-05 17:56:47,903] locust-runner-6479548fc8-8dbb5/INFO/locust.runners: All users spawned: {"StreamUser": 150} (150 total users)
+[2026-12-05 17:57:46,875] locust-runner-6479548fc8-8dbb5/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-05 17:57:47,090] locust-runner-6479548fc8-8dbb5/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     POST /ingest                                                                   65154     7(0.01%) |     31       0    1668     23 | 1100.58        0.12
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     65154     7(0.01%) |     31       0    1668     23 | 1100.58        0.12
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     POST /ingest                                                                           23     30     36     40     58     81    120    160    890   1500   1700  65154
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             23     30     36     40     58     81    120    160    890   1500   1700  65154
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+7                  POST POST /ingest: LocustBadStatusCode(code=503)                                                    
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+

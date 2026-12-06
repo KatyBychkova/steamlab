@@ -1,0 +1,3 @@
+LAST SEEN   TYPE      REASON           OBJECT              MESSAGE
+14m         Warning   Rejected         ingress/streamlab   spec.rules[0].host: Required value
+13m         Normal    AddedOrUpdated   ingress/streamlab   Configuration for streamlab/streamlab was added or updated

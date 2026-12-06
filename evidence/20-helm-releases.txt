@@ -1,0 +1,5 @@
+NAME      	NAMESPACE 	REVISION	UPDATED                              	STATUS  	CHART              	APP VERSION
+grafana   	monitoring	1       	2026-12-05 19:58:15.7995258 +0300 MSK	deployed	grafana-9.2.10     	12.0.2     
+nginx     	ingress   	1       	2026-12-05 19:58:18.2686803 +0300 MSK	deployed	nginx-ingress-1.5.0	4.0.1      
+prometheus	monitoring	1       	2026-12-05 19:57:20.2648442 +0300 MSK	deployed	prometheus-27.20.0 	v3.4.1     
+redis     	streamlab 	1       	2026-12-05 19:57:20.1121686 +0300 MSK	deployed	redis-20.13.4      	7.4.3      

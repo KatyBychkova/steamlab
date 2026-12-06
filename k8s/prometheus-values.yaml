@@ -1,0 +1,50 @@
+server:
+  persistentVolume:
+    enabled: false
+  retention: 2d
+  global:
+    scrape_interval: 10s
+    evaluation_interval: 10s
+  resources:
+    requests: {cpu: 75m, memory: 128Mi}
+    limits: {memory: 512Mi}
+alertmanager:
+  enabled: true
+  persistence:
+    enabled: false
+  config:
+    route:
+      receiver: lab-ui
+      group_wait: 5s
+    receivers:
+      - name: lab-ui
+prometheus-node-exporter:
+  enabled: false
+prometheus-pushgateway:
+  enabled: false
+kube-state-metrics:
+  enabled: true
+extraScrapeConfigs: |
+  - job_name: streamlab
+    kubernetes_sd_configs:
+      - role: pod
+        namespaces:
+          names: [streamlab]
+    relabel_configs:
+      - source_labels: [__meta_kubernetes_pod_label_app, __meta_kubernetes_pod_container_port_name, __meta_kubernetes_pod_ready]
+        action: keep
+        regex: streamlab;http;true
+      - source_labels: [__meta_kubernetes_pod_name]
+        target_label: pod
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: streamlab
+        rules:
+          - alert: StreamAnomaliesHigh
+            expr: sum(rate(streamlab_anomalies_total[1m])) * 60 > 5
+            for: 20s
+            labels:
+              severity: warning
+            annotations:
+              summary: "More than five anomalous observations per minute"

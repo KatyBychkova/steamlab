@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!go.mod
+!go.sum
+!cache.go
+!main.go
+!redis.go
+!service.go
+!stats.go
